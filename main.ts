@@ -1,4 +1,4 @@
-// Cumulative step 3: POSTS.json currently lists 3 posts.
+// Cumulative step 4: POSTS.json currently lists 4 posts.
 // A tiny checker for the list of Boost X post links kept in POSTS.json.
 // It reads the file sitting next to this script, makes sure the list holds
 // between one and four distinct web addresses, and prints them back in
